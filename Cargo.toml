@@ -15,7 +15,7 @@ exclude = [".github/", "docs/"]
 
 [dev-dependencies]
 # This version and no other: `tests/itertools.rs` finds a bug that it has.
-itertools = "=0.14.0"
+itertools = "=0.16.0"
 proptest = "1"
 
 [lints.rust]
